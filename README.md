@@ -1,0 +1,2 @@
+# workbuddySkill
+用于发布自己的技能到workbuddy的技能库
